@@ -1,0 +1,671 @@
+{
+  "Geschichte" : {
+  "categories": [
+    {
+      "title": "Antike",
+      "questions": [
+        { "value": 100, "question": "Wie hieß das berühmte Reich in Italien, das viele Grundlagen Europas legte?", "answer": "Das Römische Reich" },
+        { "value": 200, "question": "Wie nannte man die Volksversammlungen im antiken Rom?", "answer": "Comitien" },
+        { "value": 300, "question": "Welche Bauwerke nutzten die Römer zur Wasserversorgung?", "answer": "Aquädukte" },
+        { "value": 400, "question": "Wie hieß der römische Herrscher mit uneingeschränkter Macht?", "answer": "Kaiser" },
+        { "value": 500, "question": "Welche Schrift nutzten die Römer?", "answer": "Die lateinische Schrift" },
+        { "value": 600, "question": "Wie nannte man die Grenze des Römischen Reiches in Germanien?", "answer": "Limes" }
+      ]
+    },
+    {
+      "title": "Mittelalter",
+      "questions": [
+        { "value": 100, "question": "Wie hieß der König, der im Jahr 800 Kaiser wurde?", "answer": "Karl der Große" },
+        { "value": 200, "question": "Wie nennt man das typische Gesellschaftssystem des Mittelalters?", "answer": "Feudalismus" },
+        { "value": 300, "question": "Welche Person stand an der Spitze eines Klosters?", "answer": "Der Abt" },
+        { "value": 400, "question": "Wie nennt man befestigte Wohnsitze des Adels?", "answer": "Burgen" },
+        { "value": 500, "question": "Wie hieß die Gruppe der unfreien Bauern?", "answer": "Leibeigene" },
+        { "value": 600, "question": "Welche Rolle hatten Zünfte in den Städten?", "answer": "Sie regelten das Handwerk" }
+      ]
+    },
+    {
+      "title": "Reformation",
+      "questions": [
+        { "value": 100, "question": "Wer leitete die Reformation in Deutschland ein?", "answer": "Martin Luther" },
+        { "value": 200, "question": "Wie viele Thesen veröffentlichte Luther 1517?", "answer": "95 Thesen" },
+        { "value": 300, "question": "Gegen welchen kirchlichen Missstand richtete sich Luther besonders?", "answer": "Ablasshandel" },
+        { "value": 400, "question": "Wie heißt die Übersetzung der Bibel ins Deutsche durch Luther?", "answer": "Lutherbibel" },
+        { "value": 500, "question": "Wie nennt man die Anhänger Luthers?", "answer": "Protestanten" },
+        { "value": 600, "question": "Welcher Krieg folgte als religiöser Konflikt im 17. Jahrhundert?", "answer": "Der Dreißigjährige Krieg" }
+      ]
+    },
+    {
+      "title": "Absolutismus",
+      "questions": [
+        { "value": 100, "question": "Wie nennt man die uneingeschränkte Herrschaft eines Königs?", "answer": "Absolutismus" },
+        { "value": 200, "question": "Welcher französische König gilt als typischer Absolutist?", "answer": "Ludwig XIV." },
+        { "value": 300, "question": "Wie lautet der berühmte Ausspruch Ludwigs XIV.?", "answer": "Der Staat bin ich" },
+        { "value": 400, "question": "Welches Schloss symbolisiert den Absolutismus in Frankreich?", "answer": "Versailles" },
+        { "value": 500, "question": "Welche Bevölkerungsgruppe trug die Hauptsteuerlast?", "answer": "Der dritte Stand" },
+        { "value": 600, "question": "Welche Herrschaftsform forderte später mehr Mitbestimmung?", "answer": "Die Aufklärung" }
+      ]
+    },
+    {
+      "title": "Industrialisierung",
+      "questions": [
+        { "value": 100, "question": "In welchem Jahrhundert begann die Industrialisierung?", "answer": "Im 19. Jahrhundert" },
+        { "value": 200, "question": "Welche Energiequelle war anfangs besonders wichtig?", "answer": "Dampfmaschine" },
+        { "value": 300, "question": "Wie nennt man den Wechsel von Handarbeit zu Maschinenarbeit?", "answer": "Industrialisierung" },
+        { "value": 400, "question": "Wie hießen die großen Fabrikstädte mit schnellem Wachstum?", "answer": "Industriezentren" },
+        { "value": 500, "question": "Welche sozialen Probleme traten häufig auf?", "answer": "Armut und Kinderarbeit" },
+        { "value": 600, "question": "Wie nennt man den Zusammenschluss von Arbeitern?", "answer": "Gewerkschaften" }
+      ]
+    },
+    {
+      "title": "20. Jahrhundert",
+      "questions": [
+        { "value": 100, "question": "Wann begann der Erste Weltkrieg?", "answer": "1914" },
+        { "value": 200, "question": "Wie hieß die deutsche Demokratie nach dem Ersten Weltkrieg?", "answer": "Weimarer Republik" },
+        { "value": 300, "question": "Wer wurde 1933 deutscher Reichskanzler?", "answer": "Adolf Hitler" },
+        { "value": 400, "question": "Wie nennt man die Teilung Deutschlands nach 1945?", "answer": "BRD und DDR" },
+        { "value": 500, "question": "Wann fiel die Berliner Mauer?", "answer": "1989" },
+        { "value": 600, "question": "Wie heißt der Zusammenschluss europäischer Staaten heute?", "answer": "Europäische Union" }
+      ]
+    }
+  ]
+  },
+  "Mathematik": {
+    "categories": [
+      {
+        "title": "Grundrechenarten",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man das Ergebnis einer Addition?", "answer": "Summe" },
+          { "value": 200, "question": "Wie heißt das Ergebnis einer Multiplikation?", "answer": "Produkt" },
+          { "value": 300, "question": "Welche Rechenart ist das Gegenteil der Addition?", "answer": "Subtraktion" },
+          { "value": 400, "question": "Wie nennt man das Ergebnis einer Division?", "answer": "Quotient" },
+          { "value": 500, "question": "Was ist das neutrale Element der Addition?", "answer": "0" },
+          { "value": 600, "question": "Was ist das neutrale Element der Multiplikation?", "answer": "1" }
+        ]
+      },
+      {
+        "title": "Brüche",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man die Zahl über dem Bruchstrich?", "answer": "Zähler" },
+          { "value": 200, "question": "Wie nennt man die Zahl unter dem Bruchstrich?", "answer": "Nenner" },
+          { "value": 300, "question": "Wie nennt man einen Bruch mit Zähler kleiner als Nenner?", "answer": "Echter Bruch" },
+          { "value": 400, "question": "Wie heißt ein Bruch, der den Wert 1 hat?", "answer": "Gleichnamiger Bruch (z. B. 2/2)" },
+          { "value": 500, "question": "Was bedeutet es, einen Bruch zu kürzen?", "answer": "Zähler und Nenner durch dieselbe Zahl teilen" },
+          { "value": 600, "question": "Wie wandelt man einen Bruch in eine Dezimalzahl um?", "answer": "Durch Division von Zähler durch Nenner" }
+        ]
+      },
+      {
+        "title": "Geometrie",
+        "questions": [
+          { "value": 100, "question": "Wie viele Seiten hat ein Dreieck?", "answer": "3" },
+          { "value": 200, "question": "Wie nennt man ein Viereck mit vier rechten Winkeln?", "answer": "Rechteck" },
+          { "value": 300, "question": "Wie berechnet man den Umfang eines Rechtecks?", "answer": "2 · (Länge + Breite)" },
+          { "value": 400, "question": "Wie heißt die längste Seite im rechtwinkligen Dreieck?", "answer": "Hypotenuse" },
+          { "value": 500, "question": "Wie viele Grad hat ein Vollwinkel?", "answer": "360 Grad" },
+          { "value": 600, "question": "Wie nennt man eine Strecke vom Mittelpunkt zum Kreisrand?", "answer": "Radius" }
+        ]
+      },
+      {
+        "title": "Algebra",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man einen Platzhalter für Zahlen?", "answer": "Variable" },
+          { "value": 200, "question": "Wie heißt eine Gleichung mit einer Unbekannten?", "answer": "Lineare Gleichung" },
+          { "value": 300, "question": "Was bedeutet das Auflösen einer Gleichung?", "answer": "Die gesuchte Variable berechnen" },
+          { "value": 400, "question": "Wie nennt man einen Term ohne Gleichheitszeichen?", "answer": "Term" },
+          { "value": 500, "question": "Wie heißt die Lösung einer Gleichung?", "answer": "Lösungsmenge" },
+          { "value": 600, "question": "Wie nennt man das Umformen einer Gleichung?", "answer": "Äquivalenzumformung" }
+        ]
+      },
+      {
+        "title": "Funktionen",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man die Darstellung einer Funktion im Koordinatensystem?", "answer": "Graph" },
+          { "value": 200, "question": "Wie heißt die waagerechte Achse?", "answer": "x-Achse" },
+          { "value": 300, "question": "Wie heißt die senkrechte Achse?", "answer": "y-Achse" },
+          { "value": 400, "question": "Wie nennt man eine Funktion der Form y = mx + b?", "answer": "Lineare Funktion" },
+          { "value": 500, "question": "Was beschreibt der Parameter m?", "answer": "Die Steigung" },
+          { "value": 600, "question": "Was gibt der Parameter b an?", "answer": "Den y-Achsenabschnitt" }
+        ]
+      },
+      {
+        "title": "Daten & Zufall",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man den Durchschnitt von Daten?", "answer": "Arithmetisches Mittel" },
+          { "value": 200, "question": "Wie nennt man den häufigsten Wert?", "answer": "Modalwert" },
+          { "value": 300, "question": "Wie heißt der mittlere Wert einer sortierten Liste?", "answer": "Median" },
+          { "value": 400, "question": "Wie nennt man die Wahrscheinlichkeit als Zahl zwischen 0 und 1?", "answer": "Wahrscheinlichkeit" },
+          { "value": 500, "question": "Was bedeutet eine Wahrscheinlichkeit von 0?", "answer": "Das Ereignis ist unmöglich" },
+          { "value": 600, "question": "Was bedeutet eine Wahrscheinlichkeit von 1?", "answer": "Das Ereignis ist sicher" }
+        ]
+      }
+    ]
+  },
+
+  "Erdkunde": {
+    "categories": [
+      {
+        "title": "Orientierung",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man die Darstellung der Erde auf Papier?", "answer": "Karte" },
+          { "value": 200, "question": "Wie heißen die vier Himmelsrichtungen?", "answer": "Nord, Süd, Ost, West" },
+          { "value": 300, "question": "Wie nennt man Linien gleicher Höhe auf Karten?", "answer": "Höhenlinien" },
+          { "value": 400, "question": "Was zeigt der Maßstab einer Karte?", "answer": "Das Verhältnis von Karte zur Wirklichkeit" },
+          { "value": 500, "question": "Wie heißt das Gerät zur Richtungsbestimmung?", "answer": "Kompass" },
+          { "value": 600, "question": "Wie nennt man den Breitengrad 0°?", "answer": "Äquator" }
+        ]
+      },
+      {
+        "title": "Kontinente & Ozeane",
+        "questions": [
+          { "value": 100, "question": "Wie viele Kontinente gibt es?", "answer": "7" },
+          { "value": 200, "question": "Wie heißt der größte Kontinent?", "answer": "Asien" },
+          { "value": 300, "question": "Wie heißt der größte Ozean?", "answer": "Pazifischer Ozean" },
+          { "value": 400, "question": "Auf welchem Kontinent liegt Deutschland?", "answer": "Europa" },
+          { "value": 500, "question": "Wie heißt der Ozean zwischen Afrika und Amerika?", "answer": "Atlantischer Ozean" },
+          { "value": 600, "question": "Welcher Kontinent ist am dünnsten besiedelt?", "answer": "Antarktis" }
+        ]
+      },
+      {
+        "title": "Klima",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man den langfristigen Wetterzustand?", "answer": "Klima" },
+          { "value": 200, "question": "Wie nennt man heiße Gebiete um den Äquator?", "answer": "Tropen" },
+          { "value": 300, "question": "Wie heißt die gemäßigte Klimazone Deutschlands?", "answer": "Gemäßigte Zone" },
+          { "value": 400, "question": "Was misst ein Thermometer?", "answer": "Temperatur" },
+          { "value": 500, "question": "Wie nennt man starke, regelmäßige Winde in den Tropen?", "answer": "Passatwinde" },
+          { "value": 600, "question": "Wie heißt der Wechsel von Regen- und Trockenzeit?", "answer": "Monsun" }
+        ]
+      },
+      {
+        "title": "Bevölkerung",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man die Anzahl der Menschen pro Fläche?", "answer": "Bevölkerungsdichte" },
+          { "value": 200, "question": "Wie nennt man den Zuzug von Menschen?", "answer": "Migration" },
+          { "value": 300, "question": "Wie nennt man den Wegzug von Menschen?", "answer": "Emigration" },
+          { "value": 400, "question": "Wie heißt das Wachstum einer Stadt?", "answer": "Urbanisierung" },
+          { "value": 500, "question": "Was bedeutet Überbevölkerung?", "answer": "Zu viele Menschen auf engem Raum" },
+          { "value": 600, "question": "Wie nennt man sehr große Städte?", "answer": "Megastädte" }
+        ]
+      },
+      {
+        "title": "Wirtschaft",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man den Abbau von Rohstoffen?", "answer": "Primärer Sektor" },
+          { "value": 200, "question": "Wie nennt man die Verarbeitung von Rohstoffen?", "answer": "Sekundärer Sektor" },
+          { "value": 300, "question": "Wie nennt man Dienstleistungen?", "answer": "Tertiärer Sektor" },
+          { "value": 400, "question": "Wie heißt der Austausch von Waren zwischen Ländern?", "answer": "Handel" },
+          { "value": 500, "question": "Was ist ein Export?", "answer": "Ausfuhr von Waren" },
+          { "value": 600, "question": "Was ist ein Import?", "answer": "Einfuhr von Waren" }
+        ]
+      },
+      {
+        "title": "Umwelt",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man den Schutz der Natur?", "answer": "Umweltschutz" },
+          { "value": 200, "question": "Was ist ein erneuerbarer Energieträger?", "answer": "Sonne, Wind oder Wasser" },
+          { "value": 300, "question": "Wie nennt man die Erwärmung der Erde?", "answer": "Klimawandel" },
+          { "value": 400, "question": "Was verursacht den Treibhauseffekt?", "answer": "Treibhausgase" },
+          { "value": 500, "question": "Wie nennt man Mülltrennung?", "answer": "Recycling" },
+          { "value": 600, "question": "Wie nennt man nachhaltiges Wirtschaften?", "answer": "Nachhaltigkeit" }
+        ]
+      }
+    ]
+  },
+
+  "Physik": {
+    "categories": [
+      {
+        "title": "Mechanik",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man die Änderung des Ortes?", "answer": "Bewegung" },
+          { "value": 200, "question": "Wie heißt die Einheit der Geschwindigkeit?", "answer": "Meter pro Sekunde" },
+          { "value": 300, "question": "Wie nennt man die Kraft, die Körper anzieht?", "answer": "Gravitation" },
+          { "value": 400, "question": "Wie heißt das zweite Newtonsche Gesetz?", "answer": "Kraft = Masse · Beschleunigung" },
+          { "value": 500, "question": "Wie nennt man die Trägheit eines Körpers?", "answer": "Masse" },
+          { "value": 600, "question": "Wie heißt die Einheit der Kraft?", "answer": "Newton" }
+        ]
+      },
+      {
+        "title": "Energie",
+        "questions": [
+          { "value": 100, "question": "Was kann Energie bewirken?", "answer": "Arbeit verrichten" },
+          { "value": 200, "question": "Wie heißt die Energie eines bewegten Körpers?", "answer": "Bewegungsenergie" },
+          { "value": 300, "question": "Wie heißt die Energie durch Höhe?", "answer": "Lageenergie" },
+          { "value": 400, "question": "Wie heißt die Einheit der Energie?", "answer": "Joule" },
+          { "value": 500, "question": "Was ist Energieerhaltung?", "answer": "Energie geht nicht verloren" },
+          { "value": 600, "question": "Wie nennt man elektrische Energie im Haushalt?", "answer": "Elektrische Energie" }
+        ]
+      },
+      {
+        "title": "Elektrizität",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man den Fluss elektrischer Ladungen?", "answer": "Elektrischer Strom" },
+          { "value": 200, "question": "Wie heißt die Einheit der Stromstärke?", "answer": "Ampere" },
+          { "value": 300, "question": "Wie heißt die Einheit der Spannung?", "answer": "Volt" },
+          { "value": 400, "question": "Wie heißt der Widerstand mit dem Symbol R?", "answer": "Elektrischer Widerstand" },
+          { "value": 500, "question": "Wie lautet das Ohmsche Gesetz?", "answer": "U = R · I" },
+          { "value": 600, "question": "Wie nennt man einen geschlossenen Stromkreis?", "answer": "Stromkreis" }
+        ]
+      },
+      {
+        "title": "Optik",
+        "questions": [
+          { "value": 100, "question": "Was ist Licht?", "answer": "Elektromagnetische Strahlung" },
+          { "value": 200, "question": "Wie nennt man die Ablenkung von Licht?", "answer": "Brechung" },
+          { "value": 300, "question": "Wie nennt man das Zurückwerfen von Licht?", "answer": "Reflexion" },
+          { "value": 400, "question": "Wie heißt das Zerlegen von Licht in Farben?", "answer": "Spektrum" },
+          { "value": 500, "question": "Wie nennt man ein durchsichtiges Material?", "answer": "Transparent" },
+          { "value": 600, "question": "Wie nennt man die Geschwindigkeit des Lichts?", "answer": "Lichtgeschwindigkeit" }
+        ]
+      },
+      {
+        "title": "Wärmelehre",
+        "questions": [
+          { "value": 100, "question": "Was misst ein Thermometer?", "answer": "Temperatur" },
+          { "value": 200, "question": "Wie heißt die Einheit der Temperatur?", "answer": "Grad Celsius" },
+          { "value": 300, "question": "Wie nennt man den Übergang von fest zu flüssig?", "answer": "Schmelzen" },
+          { "value": 400, "question": "Wie nennt man den Übergang von flüssig zu gasförmig?", "answer": "Verdampfen" },
+          { "value": 500, "question": "Wie nennt man die Übertragung von Wärme durch Teilchenbewegung?", "answer": "Wärmeleitung" },
+          { "value": 600, "question": "Wie nennt man Wärmeübertragung durch Strömung?", "answer": "Konvektion" }
+        ]
+      },
+      {
+        "title": "Schall",
+        "questions": [
+          { "value": 100, "question": "Was ist Schall?", "answer": "Eine mechanische Welle" },
+          { "value": 200, "question": "Wie heißt die Einheit der Lautstärke?", "answer": "Dezibel" },
+          { "value": 300, "question": "Wie breitet sich Schall aus?", "answer": "Als Welle" },
+          { "value": 400, "question": "Wie nennt man hohe Töne?", "answer": "Hohe Frequenz" },
+          { "value": 500, "question": "Wie nennt man tiefe Töne?", "answer": "Niedrige Frequenz" },
+          { "value": 600, "question": "Warum hört man im Vakuum nichts?", "answer": "Schall braucht ein Medium" }
+        ]
+      }
+    ]
+  },
+  "Physik Oberstufe GK (NRW)": {
+    "categories": [
+      {
+        "title": "Mechanik",
+        "questions": [
+          { "value": 100, "question": "Wie lautet die Definition der Geschwindigkeit?", "answer": "Weg pro Zeit (v = s / t)" },
+          { "value": 200, "question": "Wie lautet das zweite Newtonsche Gesetz?", "answer": "Kraft = Masse · Beschleunigung (F = m · a)" },
+          { "value": 300, "question": "Was beschreibt der Impuls eines Körpers?", "answer": "Produkt aus Masse und Geschwindigkeit (p = m · v)" },
+          { "value": 400, "question": "Wie lautet der Impulserhaltungssatz?", "answer": "In einem abgeschlossenen System bleibt der Gesamtimpuls erhalten" },
+          { "value": 500, "question": "Wie berechnet man die kinetische Energie?", "answer": "Eₖ = ½ · m · v²" },
+          { "value": 600, "question": "Was ist eine Zentripetalkraft?", "answer": "Kraft, die einen Körper auf einer Kreisbahn hält" }
+        ]
+      },
+      {
+        "title": "Arbeit & Energie",
+        "questions": [
+          { "value": 100, "question": "Wie ist physikalische Arbeit definiert?", "answer": "Produkt aus Kraft und Weg (W = F · s)" },
+          { "value": 200, "question": "Wie lautet die Formel der potenziellen Energie im Schwerefeld?", "answer": "Eₚ = m · g · h" },
+          { "value": 300, "question": "Was besagt der Energieerhaltungssatz?", "answer": "Energie kann nicht erzeugt oder vernichtet werden" },
+          { "value": 400, "question": "Was ist mechanische Energie?", "answer": "Summe aus kinetischer und potenzieller Energie" },
+          { "value": 500, "question": "Was ist Leistung?", "answer": "Arbeit pro Zeit (P = W / t)" },
+          { "value": 600, "question": "Wie lautet die Einheit der Leistung?", "answer": "Watt" }
+        ]
+      },
+      {
+        "title": "Elektrisches Feld",
+        "questions": [
+          { "value": 100, "question": "Was ist elektrische Ladung?", "answer": "Physikalische Eigenschaft von Teilchen" },
+          { "value": 200, "question": "Wie lautet die Definition der elektrischen Feldstärke?", "answer": "Kraft pro Ladung (E = F / q)" },
+          { "value": 300, "question": "Was beschreibt die elektrische Spannung?", "answer": "Energie pro Ladung (U = W / q)" },
+          { "value": 400, "question": "Wie verlaufen Feldlinien im elektrischen Feld?", "answer": "Von positiv nach negativ" },
+          { "value": 500, "question": "Was ist ein homogenes elektrisches Feld?", "answer": "Feld mit konstanter Feldstärke und parallelen Feldlinien" },
+          { "value": 600, "question": "Welche Einheit hat die elektrische Feldstärke?", "answer": "Volt pro Meter" }
+        ]
+      },
+      {
+        "title": "Magnetisches Feld & Induktion",
+        "questions": [
+          { "value": 100, "question": "Was erzeugt ein Magnetfeld?", "answer": "Bewegte elektrische Ladungen oder Magnete" },
+          { "value": 200, "question": "Wie verlaufen magnetische Feldlinien?", "answer": "Von Nord nach Süd (außerhalb des Magneten)" },
+          { "value": 300, "question": "Was beschreibt die Lorentzkraft?", "answer": "Kraft auf bewegte Ladungen im Magnetfeld" },
+          { "value": 400, "question": "Was versteht man unter elektromagnetischer Induktion?", "answer": "Erzeugung einer Spannung durch Änderung des Magnetfelds" },
+          { "value": 500, "question": "Wie lautet das Induktionsgesetz?", "answer": "Uₙ ∼ Änderungsrate des magnetischen Flusses" },
+          { "value": 600, "question": "Was besagt die Lenzsche Regel?", "answer": "Induzierter Strom wirkt der Ursache entgegen" }
+        ]
+      },
+      {
+        "title": "Schwingungen & Wellen",
+        "questions": [
+          { "value": 100, "question": "Was ist eine Schwingung?", "answer": "Periodische Bewegung um eine Ruhelage" },
+          { "value": 200, "question": "Was ist die Periodendauer?", "answer": "Zeit für eine vollständige Schwingung" },
+          { "value": 300, "question": "Wie hängen Frequenz und Periodendauer zusammen?", "answer": "f = 1 / T" },
+          { "value": 400, "question": "Was ist eine mechanische Welle?", "answer": "Ausbreitung einer Schwingung in einem Medium" },
+          { "value": 500, "question": "Was beschreibt die Wellenlänge?", "answer": "Abstand zweier gleichphasiger Punkte" },
+          { "value": 600, "question": "Wie lautet die Wellengleichung?", "answer": "v = λ · f" }
+        ]
+      },
+      {
+        "title": "Atom- & Quantenphysik",
+        "questions": [
+          { "value": 100, "question": "Was ist ein Photon?", "answer": "Lichtquant" },
+          { "value": 200, "question": "Was beschreibt der photoelektrische Effekt?", "answer": "Austritt von Elektronen durch Licht" },
+          { "value": 300, "question": "Wovon hängt die Energie eines Photons ab?", "answer": "Von seiner Frequenz (E = h · f)" },
+          { "value": 400, "question": "Was ist ein Energieniveau?", "answer": "Erlaubter Energiezustand eines Elektrons" },
+          { "value": 500, "question": "Was ist das Bohrsche Atommodell?", "answer": "Modell mit festen Elektronenbahnen" },
+          { "value": 600, "question": "Was bedeutet Welle-Teilchen-Dualismus?", "answer": "Teilchen zeigen Wellen- und Teilcheneigenschaften" }
+        ]
+      }
+    ]
+  },
+  "Mathematik Abi GK (NRW)": {
+    "categories": [
+      {
+        "title": "Analysis – Grundlagen",
+        "questions": [
+          { "value": 100, "question": "Was beschreibt eine Funktion?", "answer": "Eine eindeutige Zuordnung von x-Werten zu y-Werten" },
+          { "value": 200, "question": "Wie nennt man die Lösungsmenge von f(x)=0?", "answer": "Nullstellen" },
+          { "value": 300, "question": "Was ist der Definitionsbereich?", "answer": "Alle zulässigen x-Werte einer Funktion" },
+          { "value": 400, "question": "Was bedeutet Stetigkeit an einer Stelle?", "answer": "Der Funktionsgraph hat dort keinen Sprung" },
+          { "value": 500, "question": "Was ist ein Grenzwert?", "answer": "Der Wert, dem sich eine Funktion annähert" },
+          { "value": 600, "question": "Was beschreibt das Verhalten im Unendlichen?", "answer": "Den Grenzwert für x → ±∞" }
+        ]
+      },
+      {
+        "title": "Differentialrechnung",
+        "questions": [
+          { "value": 100, "question": "Was beschreibt die erste Ableitung?", "answer": "Die Steigung der Tangente" },
+          { "value": 200, "question": "Wie lautet die Ableitung von f(x)=x²?", "answer": "f′(x)=2x" },
+          { "value": 300, "question": "Was sind Extremstellen?", "answer": "Hoch- oder Tiefpunkte einer Funktion" },
+          { "value": 400, "question": "Wie erkennt man ein lokales Maximum?", "answer": "Ableitung wechselt von + nach −" },
+          { "value": 500, "question": "Was beschreibt die zweite Ableitung?", "answer": "Die Krümmung des Graphen" },
+          { "value": 600, "question": "Was kennzeichnet einen Wendepunkt?", "answer": "Vorzeichenwechsel der zweiten Ableitung" }
+        ]
+      },
+      {
+        "title": "Integralrechnung",
+        "questions": [
+          { "value": 100, "question": "Was beschreibt ein bestimmtes Integral?", "answer": "Den Flächeninhalt zwischen Graph und x-Achse" },
+          { "value": 200, "question": "Wie lautet eine Stammfunktion von f(x)=2x?", "answer": "F(x)=x²" },
+          { "value": 300, "question": "Was ist das Hauptziel der Integralrechnung?", "answer": "Flächen- und Inhaltsberechnung" },
+          { "value": 400, "question": "Was bedeutet das Integral von a bis b?", "answer": "Fläche im Intervall [a,b]" },
+          { "value": 500, "question": "Wie hängen Ableitung und Integral zusammen?", "answer": "Sie sind Umkehrprozesse" },
+          { "value": 600, "question": "Was ist eine Flächenbilanz?", "answer": "Positive minus negative Flächen" }
+        ]
+      },
+      {
+        "title": "Lineare Algebra",
+        "questions": [
+          { "value": 100, "question": "Was ist ein Vektor?", "answer": "Ein gerichteter Pfeil mit Betrag und Richtung" },
+          { "value": 200, "question": "Wie nennt man den Betrag eines Vektors?", "answer": "Länge" },
+          { "value": 300, "question": "Wie lautet die Koordinatenform eines Vektors?", "answer": "(x, y, z)" },
+          { "value": 400, "question": "Was beschreibt ein Skalarprodukt?", "answer": "Winkelbeziehung zweier Vektoren" },
+          { "value": 500, "question": "Wann stehen zwei Vektoren senkrecht?", "answer": "Wenn ihr Skalarprodukt 0 ist" },
+          { "value": 600, "question": "Was ist eine Gerade im Raum?", "answer": "Eine Menge von Punkten in Parameterform" }
+        ]
+      },
+      {
+        "title": "Analytische Geometrie",
+        "questions": [
+          { "value": 100, "question": "Wie beschreibt man eine Gerade im Raum?", "answer": "Stützvektor + Parameter · Richtungsvektor" },
+          { "value": 200, "question": "Was ist eine Ebene?", "answer": "Eine zweidimensionale Punktmenge im Raum" },
+          { "value": 300, "question": "Wie erkennt man parallele Geraden?", "answer": "Richtungsvektoren sind Vielfache" },
+          { "value": 400, "question": "Wann schneiden sich zwei Geraden?", "answer": "Wenn sie einen gemeinsamen Punkt haben" },
+          { "value": 500, "question": "Was ist ein Normalenvektor?", "answer": "Ein Vektor senkrecht zur Ebene" },
+          { "value": 600, "question": "Was beschreibt der Abstand Punkt–Ebene?", "answer": "Kürzeste Entfernung zwischen Punkt und Ebene" }
+        ]
+      },
+      {
+        "title": "Stochastik",
+        "questions": [
+          { "value": 100, "question": "Was ist ein Zufallsexperiment?", "answer": "Ein Versuch mit unvorhersehbarem Ergebnis" },
+          { "value": 200, "question": "Wie berechnet man eine Wahrscheinlichkeit?", "answer": "Günstige Ergebnisse / mögliche Ergebnisse" },
+          { "value": 300, "question": "Was ist ein Baumdiagramm?", "answer": "Grafische Darstellung mehrstufiger Zufallsversuche" },
+          { "value": 400, "question": "Was bedeutet Unabhängigkeit?", "answer": "Ereignisse beeinflussen sich nicht" },
+          { "value": 500, "question": "Was ist eine Binomialverteilung?", "answer": "Verteilung bei festem n und konstanter Trefferwahrscheinlichkeit" },
+          { "value": 600, "question": "Was beschreibt der Erwartungswert?", "answer": "Langfristiger Mittelwert eines Zufallsexperiments" }
+        ]
+      }
+    ]
+  },
+  "Herr der Ringe": {
+    "categories": [
+      {
+        "title": "Charaktere",
+        "questions": [
+          { "value": 100, "question": "Wie heißt der Ringträger?", "answer": "Frodo Beutlin" },
+          { "value": 200, "question": "Wer begleitet Frodo treu?", "answer": "Samweis Gamdschie" },
+          { "value": 300, "question": "Wie heißt der Waldläufer?", "answer": "Aragorn" },
+          { "value": 400, "question": "Welcher Zauberer ist grau?", "answer": "Gandalf" },
+          { "value": 500, "question": "Wie heißt der Elb mit dem Bogen?", "answer": "Legolas" },
+          { "value": 600, "question": "Wie heißt der Zwerg?", "answer": "Gimli" }
+        ]
+      },
+      {
+        "title": "Orte",
+        "questions": [
+          { "value": 100, "question": "Heimat der Hobbits?", "answer": "Auenland" },
+          { "value": 200, "question": "Stadt von Gondor?", "answer": "Minas Tirith" },
+          { "value": 300, "question": "Zwergenmine?", "answer": "Moria" },
+          { "value": 400, "question": "Elbenwald?", "answer": "Lothlórien" },
+          { "value": 500, "question": "Saruman lebt wo?", "answer": "Isengart" },
+          { "value": 600, "question": "Ziel des Rings?", "answer": "Schicksalsberg" }
+        ]
+      },
+      {
+        "title": "Gegenstände",
+        "questions": [
+          { "value": 100, "question": "Name des Rings?", "answer": "Der Eine Ring" },
+          { "value": 200, "question": "Aragorns Schwert?", "answer": "Andúril" },
+          { "value": 300, "question": "Elbenseil heißt?", "answer": "Lembas-Seil" },
+          { "value": 400, "question": "Leichtes Metall?", "answer": "Mithril" },
+          { "value": 500, "question": "Stab Gandalfs ist ein…", "answer": "Zauberstab" },
+          { "value": 600, "question": "Ringgeister heißen?", "answer": "Nazgûl" }
+        ]
+      },
+      {
+        "title": "Völker",
+        "questions": [
+          { "value": 100, "question": "Kleines Volk?", "answer": "Hobbits" },
+          { "value": 200, "question": "Unsterbliches Volk?", "answer": "Elben" },
+          { "value": 300, "question": "Bergbewohner?", "answer": "Zwerge" },
+          { "value": 400, "question": "Menschenreich?", "answer": "Gondor" },
+          { "value": 500, "question": "Dunkle Diener Saurons?", "answer": "Orks" },
+          { "value": 600, "question": "Reiter von Rohan sind…", "answer": "Menschen" }
+        ]
+      },
+      {
+        "title": "Magie",
+        "questions": [
+          { "value": 100, "question": "Zaubererfarbe Gandalfs am Ende?", "answer": "Weiß" },
+          { "value": 200, "question": "Ring macht was?", "answer": "Unsichtbar" },
+          { "value": 300, "question": "Sauron ist…", "answer": "Dunkler Herrscher" },
+          { "value": 400, "question": "Wie viele Ringe für Menschen?", "answer": "9" },
+          { "value": 500, "question": "Elbenringe Anzahl?", "answer": "3" },
+          { "value": 600, "question": "Schmied des Rings?", "answer": "Sauron" }
+        ]
+      },
+      {
+        "title": "Filme",
+        "questions": [
+          { "value": 100, "question": "Regisseur?", "answer": "Peter Jackson" },
+          { "value": 200, "question": "Erster Teil?", "answer": "Die Gefährten" },
+          { "value": 300, "question": "Zweiter Teil?", "answer": "Die zwei Türme" },
+          { "value": 400, "question": "Dritter Teil?", "answer": "Die Rückkehr des Königs" },
+          { "value": 500, "question": "Filmtrilogie?", "answer": "3 Filme" },
+          { "value": 600, "question": "Basierend auf Buch von?", "answer": "J. R. R. Tolkien" }
+        ]
+      }
+    ]
+  },
+
+  "Die Simpsons": {
+    "categories": [
+      {
+        "title": "Familie",
+        "questions": [
+          { "value": 100, "question": "Vater?", "answer": "Homer" },
+          { "value": 200, "question": "Mutter?", "answer": "Marge" },
+          { "value": 300, "question": "Sohn?", "answer": "Bart" },
+          { "value": 400, "question": "Älteste Tochter?", "answer": "Lisa" },
+          { "value": 500, "question": "Baby?", "answer": "Maggie" },
+          { "value": 600, "question": "Hund?", "answer": "Knecht Ruprecht" }
+        ]
+      },
+      {
+        "title": "Springfield",
+        "questions": [
+          { "value": 100, "question": "Stadtname?", "answer": "Springfield" },
+          { "value": 200, "question": "Kraftwerkchef?", "answer": "Mr. Burns" },
+          { "value": 300, "question": "Barbesitzer?", "answer": "Moe" },
+          { "value": 400, "question": "Nachbar?", "answer": "Ned Flanders" },
+          { "value": 500, "question": "Polizeichef?", "answer": "Chief Wiggum" },
+          { "value": 600, "question": "Schule heißt?", "answer": "Springfield Elementary" }
+        ]
+      },
+      {
+        "title": "Running Gags",
+        "questions": [
+          { "value": 100, "question": "Homers Ausruf?", "answer": "D’oh!" },
+          { "value": 200, "question": "Barts Spruch?", "answer": "Eat my shorts!" },
+          { "value": 300, "question": "Homers Lieblingsbier?", "answer": "Duff" },
+          { "value": 400, "question": "Lisas Instrument?", "answer": "Saxophon" },
+          { "value": 500, "question": "Marge Haarfarbe?", "answer": "Blau" },
+          { "value": 600, "question": "Homers Auto Farbe?", "answer": "Rosa" }
+        ]
+      },
+      {
+        "title": "Nebenfiguren",
+        "questions": [
+          { "value": 100, "question": "Comicverkäufer?", "answer": "Comic Book Guy" },
+          { "value": 200, "question": "Schulleiter?", "answer": "Skinner" },
+          { "value": 300, "question": "Clown?", "answer": "Krusty" },
+          { "value": 400, "question": "Reverend?", "answer": "Lovejoy" },
+          { "value": 500, "question": "Arzt?", "answer": "Dr. Hibbert" },
+          { "value": 600, "question": "Wissenschaftler?", "answer": "Professor Frink" }
+        ]
+      },
+      {
+        "title": "Orte",
+        "questions": [
+          { "value": 100, "question": "Homers Arbeitsplatz?", "answer": "Kernkraftwerk" },
+          { "value": 200, "question": "Lieblingsbar?", "answer": "Moes Taverne" },
+          { "value": 300, "question": "Fastfood?", "answer": "Krusty Burger" },
+          { "value": 400, "question": "Schule?", "answer": "Springfield Elementary" },
+          { "value": 500, "question": "Kirche?", "answer": "Springfield Church" },
+          { "value": 600, "question": "Fernsehsender?", "answer": "Channel 6" }
+        ]
+      },
+      {
+        "title": "Serie",
+        "questions": [
+          { "value": 100, "question": "Animationsserie?", "answer": "Ja" },
+          { "value": 200, "question": "Erstausstrahlung?", "answer": "1989" },
+          { "value": 300, "question": "Schöpfer?", "answer": "Matt Groening" },
+          { "value": 400, "question": "Gelbe Hautfarbe?", "answer": "Stilmittel" },
+          { "value": 500, "question": "Genre?", "answer": "Satire" },
+          { "value": 600, "question": "Längste US-Serie?", "answer": "Ja" }
+        ]
+      }
+    ]
+  },
+
+  "Filme – Allgemein": {
+    "categories": [
+      { "title": "Klassiker", "questions": [
+        { "value": 100, "question": "Regisseur von Jurassic Park?", "answer": "Steven Spielberg" },
+        { "value": 200, "question": "Matrix Hauptfigur?", "answer": "Neo" },
+        { "value": 300, "question": "Titanic Hauptdarstellerin?", "answer": "Kate Winslet" },
+        { "value": 400, "question": "Batman ist…", "answer": "Bruce Wayne" },
+        { "value": 500, "question": "Herr der Ringe Genre?", "answer": "Fantasy" },
+        { "value": 600, "question": "Star Wars Schöpfer?", "answer": "George Lucas" }
+      ]},
+      { "title": "Genres", "questions": [
+        { "value": 100, "question": "Gruselfilm?", "answer": "Horror" },
+        { "value": 200, "question": "Lustiger Film?", "answer": "Komödie" },
+        { "value": 300, "question": "Zukunftsfilm?", "answer": "Science-Fiction" },
+        { "value": 400, "question": "Zeichentrick?", "answer": "Animation" },
+        { "value": 500, "question": "Kriminalfilm?", "answer": "Krimi" },
+        { "value": 600, "question": "Abenteuerfilm?", "answer": "Adventure" }
+      ]},
+      { "title": "Regisseure", "questions": [
+        { "value": 100, "question": "Inception?", "answer": "Christopher Nolan" },
+        { "value": 200, "question": "Pulp Fiction?", "answer": "Quentin Tarantino" },
+        { "value": 300, "question": "Avatar?", "answer": "James Cameron" },
+        { "value": 400, "question": "Star Wars?", "answer": "George Lucas" },
+        { "value": 500, "question": "E.T.?", "answer": "Steven Spielberg" },
+        { "value": 600, "question": "Herr der Ringe?", "answer": "Peter Jackson" }
+      ]},
+      { "title": "Schauspieler", "questions": [
+        { "value": 100, "question": "Iron Man?", "answer": "Robert Downey Jr." },
+        { "value": 200, "question": "Jack Sparrow?", "answer": "Johnny Depp" },
+        { "value": 300, "question": "Terminator?", "answer": "Arnold Schwarzenegger" },
+        { "value": 400, "question": "Forrest Gump?", "answer": "Tom Hanks" },
+        { "value": 500, "question": "Matrix Hauptdarsteller?", "answer": "Keanu Reeves" },
+        { "value": 600, "question": "Rocky?", "answer": "Sylvester Stallone" }
+      ]},
+      { "title": "Zitate", "questions": [
+        { "value": 100, "question": "„Ich bin dein Vater“?", "answer": "Star Wars" },
+        { "value": 200, "question": "„Hasta la vista, Baby“?", "answer": "Terminator 2" },
+        { "value": 300, "question": "„Why so serious?“?", "answer": "The Dark Knight" },
+        { "value": 400, "question": "„My precious“?", "answer": "Herr der Ringe" },
+        { "value": 500, "question": "„Run, Forrest, run!“?", "answer": "Forrest Gump" },
+        { "value": 600, "question": "„I’ll be back“?", "answer": "Terminator" }
+      ]},
+      { "title": "Preise", "questions": [
+        { "value": 100, "question": "Wichtigster Filmpreis?", "answer": "Oscar" },
+        { "value": 200, "question": "Goldene Palme?", "answer": "Cannes" },
+        { "value": 300, "question": "Deutscher Filmpreis?", "answer": "Lola" },
+        { "value": 400, "question": "Preis für Animation?", "answer": "Oscar" },
+        { "value": 500, "question": "Preisverleihung jährlich?", "answer": "Ja" },
+        { "value": 600, "question": "Schauspiel-Oscar?", "answer": "Academy Award" }
+      ]}
+    ]
+  },
+
+  "Allgemeinwissen": {
+    "categories": [
+      { "title": "Natur", "questions": [
+        { "value": 100, "question": "Höchster Berg?", "answer": "Mount Everest" },
+        { "value": 200, "question": "Größter Ozean?", "answer": "Pazifik" },
+        { "value": 300, "question": "Sonne ist ein…", "answer": "Stern" },
+        { "value": 400, "question": "H₂O?", "answer": "Wasser" },
+        { "value": 500, "question": "Rote Planeten?", "answer": "Mars" },
+        { "value": 600, "question": "Größtes Land?", "answer": "Russland" }
+      ]},
+      { "title": "Geschichte", "questions": [
+        { "value": 100, "question": "Erster Weltkrieg?", "answer": "1914" },
+        { "value": 200, "question": "Mauerfall?", "answer": "1989" },
+        { "value": 300, "question": "Antike Hochkultur?", "answer": "Ägypten" },
+        { "value": 400, "question": "Römisches Reich?", "answer": "Antike" },
+        { "value": 500, "question": "Franz. Revolution?", "answer": "1789" },
+        { "value": 600, "question": "Wiedervereinigung?", "answer": "1990" }
+      ]},
+      { "title": "Technik", "questions": [
+        { "value": 100, "question": "WWW?", "answer": "World Wide Web" },
+        { "value": 200, "question": "Computerhirn?", "answer": "CPU" },
+        { "value": 300, "question": "Smartphone ist…", "answer": "Mobilgerät" },
+        { "value": 400, "question": "Internet ist…", "answer": "Netzwerk" },
+        { "value": 500, "question": "KI?", "answer": "Künstliche Intelligenz" },
+        { "value": 600, "question": "Open Source?", "answer": "Freier Quellcode" }
+      ]},
+      { "title": "Sport", "questions": [
+        { "value": 100, "question": "WM-Sportart?", "answer": "Fußball" },
+        { "value": 200, "question": "Olympische Spiele?", "answer": "Sportereignis" },
+        { "value": 300, "question": "Tennisgröße?", "answer": "Grand Slam" },
+        { "value": 400, "question": "Basketballpunkte?", "answer": "2 oder 3" },
+        { "value": 500, "question": "Formel 1?", "answer": "Autorennen" },
+        { "value": 600, "question": "Handballteamgröße?", "answer": "7 Spieler" }
+      ]},
+      { "title": "Kultur", "questions": [
+        { "value": 100, "question": "Faust Autor?", "answer": "Goethe" },
+        { "value": 200, "question": "Mona Lisa Maler?", "answer": "Da Vinci" },
+        { "value": 300, "question": "Nationalhymne?", "answer": "Lied der Deutschen" },
+        { "value": 400, "question": "Opernstadt?", "answer": "Wien" },
+        { "value": 500, "question": "Sprache in Brasilien?", "answer": "Portugiesisch" },
+        { "value": 600, "question": "Euro ist…", "answer": "Währung" }
+      ]},
+      { "title": "Alltag", "questions": [
+        { "value": 100, "question": "24 Stunden = ?", "answer": "Ein Tag" },
+        { "value": 200, "question": "7 Tage = ?", "answer": "Eine Woche" },
+        { "value": 300, "question": "12 Monate = ?", "answer": "Ein Jahr" },
+        { "value": 400, "question": "Ampelfarbe Halt?", "answer": "Rot" },
+        { "value": 500, "question": "Eis schmilzt bei?", "answer": "0 °C" },
+        { "value": 600, "question": "Sonnenaufgang Richtung?", "answer": "Osten" }
+      ]}
+    ]
+  }
+}

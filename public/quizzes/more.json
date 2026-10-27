@@ -1,0 +1,214 @@
+{
+  "Mathematik": {
+    "categories": [
+      {
+        "title": "Grundrechenarten",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man das Ergebnis einer Addition?", "answer": "Summe" },
+          { "value": 200, "question": "Wie heißt das Ergebnis einer Multiplikation?", "answer": "Produkt" },
+          { "value": 300, "question": "Welche Rechenart ist das Gegenteil der Addition?", "answer": "Subtraktion" },
+          { "value": 400, "question": "Wie nennt man das Ergebnis einer Division?", "answer": "Quotient" },
+          { "value": 500, "question": "Was ist das neutrale Element der Addition?", "answer": "0" },
+          { "value": 600, "question": "Was ist das neutrale Element der Multiplikation?", "answer": "1" }
+        ]
+      },
+      {
+        "title": "Brüche",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man die Zahl über dem Bruchstrich?", "answer": "Zähler" },
+          { "value": 200, "question": "Wie nennt man die Zahl unter dem Bruchstrich?", "answer": "Nenner" },
+          { "value": 300, "question": "Wie nennt man einen Bruch mit Zähler kleiner als Nenner?", "answer": "Echter Bruch" },
+          { "value": 400, "question": "Wie heißt ein Bruch, der den Wert 1 hat?", "answer": "Gleichnamiger Bruch (z. B. 2/2)" },
+          { "value": 500, "question": "Was bedeutet es, einen Bruch zu kürzen?", "answer": "Zähler und Nenner durch dieselbe Zahl teilen" },
+          { "value": 600, "question": "Wie wandelt man einen Bruch in eine Dezimalzahl um?", "answer": "Durch Division von Zähler durch Nenner" }
+        ]
+      },
+      {
+        "title": "Geometrie",
+        "questions": [
+          { "value": 100, "question": "Wie viele Seiten hat ein Dreieck?", "answer": "3" },
+          { "value": 200, "question": "Wie nennt man ein Viereck mit vier rechten Winkeln?", "answer": "Rechteck" },
+          { "value": 300, "question": "Wie berechnet man den Umfang eines Rechtecks?", "answer": "2 · (Länge + Breite)" },
+          { "value": 400, "question": "Wie heißt die längste Seite im rechtwinkligen Dreieck?", "answer": "Hypotenuse" },
+          { "value": 500, "question": "Wie viele Grad hat ein Vollwinkel?", "answer": "360 Grad" },
+          { "value": 600, "question": "Wie nennt man eine Strecke vom Mittelpunkt zum Kreisrand?", "answer": "Radius" }
+        ]
+      },
+      {
+        "title": "Algebra",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man einen Platzhalter für Zahlen?", "answer": "Variable" },
+          { "value": 200, "question": "Wie heißt eine Gleichung mit einer Unbekannten?", "answer": "Lineare Gleichung" },
+          { "value": 300, "question": "Was bedeutet das Auflösen einer Gleichung?", "answer": "Die gesuchte Variable berechnen" },
+          { "value": 400, "question": "Wie nennt man einen Term ohne Gleichheitszeichen?", "answer": "Term" },
+          { "value": 500, "question": "Wie heißt die Lösung einer Gleichung?", "answer": "Lösungsmenge" },
+          { "value": 600, "question": "Wie nennt man das Umformen einer Gleichung?", "answer": "Äquivalenzumformung" }
+        ]
+      },
+      {
+        "title": "Funktionen",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man die Darstellung einer Funktion im Koordinatensystem?", "answer": "Graph" },
+          { "value": 200, "question": "Wie heißt die waagerechte Achse?", "answer": "x-Achse" },
+          { "value": 300, "question": "Wie heißt die senkrechte Achse?", "answer": "y-Achse" },
+          { "value": 400, "question": "Wie nennt man eine Funktion der Form y = mx + b?", "answer": "Lineare Funktion" },
+          { "value": 500, "question": "Was beschreibt der Parameter m?", "answer": "Die Steigung" },
+          { "value": 600, "question": "Was gibt der Parameter b an?", "answer": "Den y-Achsenabschnitt" }
+        ]
+      },
+      {
+        "title": "Daten & Zufall",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man den Durchschnitt von Daten?", "answer": "Arithmetisches Mittel" },
+          { "value": 200, "question": "Wie nennt man den häufigsten Wert?", "answer": "Modalwert" },
+          { "value": 300, "question": "Wie heißt der mittlere Wert einer sortierten Liste?", "answer": "Median" },
+          { "value": 400, "question": "Wie nennt man die Wahrscheinlichkeit als Zahl zwischen 0 und 1?", "answer": "Wahrscheinlichkeit" },
+          { "value": 500, "question": "Was bedeutet eine Wahrscheinlichkeit von 0?", "answer": "Das Ereignis ist unmöglich" },
+          { "value": 600, "question": "Was bedeutet eine Wahrscheinlichkeit von 1?", "answer": "Das Ereignis ist sicher" }
+        ]
+      }
+    ]
+  },
+
+  "Erdkunde": {
+    "categories": [
+      {
+        "title": "Orientierung",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man die Darstellung der Erde auf Papier?", "answer": "Karte" },
+          { "value": 200, "question": "Wie heißen die vier Himmelsrichtungen?", "answer": "Nord, Süd, Ost, West" },
+          { "value": 300, "question": "Wie nennt man Linien gleicher Höhe auf Karten?", "answer": "Höhenlinien" },
+          { "value": 400, "question": "Was zeigt der Maßstab einer Karte?", "answer": "Das Verhältnis von Karte zur Wirklichkeit" },
+          { "value": 500, "question": "Wie heißt das Gerät zur Richtungsbestimmung?", "answer": "Kompass" },
+          { "value": 600, "question": "Wie nennt man den Breitengrad 0°?", "answer": "Äquator" }
+        ]
+      },
+      {
+        "title": "Kontinente & Ozeane",
+        "questions": [
+          { "value": 100, "question": "Wie viele Kontinente gibt es?", "answer": "7" },
+          { "value": 200, "question": "Wie heißt der größte Kontinent?", "answer": "Asien" },
+          { "value": 300, "question": "Wie heißt der größte Ozean?", "answer": "Pazifischer Ozean" },
+          { "value": 400, "question": "Auf welchem Kontinent liegt Deutschland?", "answer": "Europa" },
+          { "value": 500, "question": "Wie heißt der Ozean zwischen Afrika und Amerika?", "answer": "Atlantischer Ozean" },
+          { "value": 600, "question": "Welcher Kontinent ist am dünnsten besiedelt?", "answer": "Antarktis" }
+        ]
+      },
+      {
+        "title": "Klima",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man den langfristigen Wetterzustand?", "answer": "Klima" },
+          { "value": 200, "question": "Wie nennt man heiße Gebiete um den Äquator?", "answer": "Tropen" },
+          { "value": 300, "question": "Wie heißt die gemäßigte Klimazone Deutschlands?", "answer": "Gemäßigte Zone" },
+          { "value": 400, "question": "Was misst ein Thermometer?", "answer": "Temperatur" },
+          { "value": 500, "question": "Wie nennt man starke, regelmäßige Winde in den Tropen?", "answer": "Passatwinde" },
+          { "value": 600, "question": "Wie heißt der Wechsel von Regen- und Trockenzeit?", "answer": "Monsun" }
+        ]
+      },
+      {
+        "title": "Bevölkerung",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man die Anzahl der Menschen pro Fläche?", "answer": "Bevölkerungsdichte" },
+          { "value": 200, "question": "Wie nennt man den Zuzug von Menschen?", "answer": "Migration" },
+          { "value": 300, "question": "Wie nennt man den Wegzug von Menschen?", "answer": "Emigration" },
+          { "value": 400, "question": "Wie heißt das Wachstum einer Stadt?", "answer": "Urbanisierung" },
+          { "value": 500, "question": "Was bedeutet Überbevölkerung?", "answer": "Zu viele Menschen auf engem Raum" },
+          { "value": 600, "question": "Wie nennt man sehr große Städte?", "answer": "Megastädte" }
+        ]
+      },
+      {
+        "title": "Wirtschaft",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man den Abbau von Rohstoffen?", "answer": "Primärer Sektor" },
+          { "value": 200, "question": "Wie nennt man die Verarbeitung von Rohstoffen?", "answer": "Sekundärer Sektor" },
+          { "value": 300, "question": "Wie nennt man Dienstleistungen?", "answer": "Tertiärer Sektor" },
+          { "value": 400, "question": "Wie heißt der Austausch von Waren zwischen Ländern?", "answer": "Handel" },
+          { "value": 500, "question": "Was ist ein Export?", "answer": "Ausfuhr von Waren" },
+          { "value": 600, "question": "Was ist ein Import?", "answer": "Einfuhr von Waren" }
+        ]
+      },
+      {
+        "title": "Umwelt",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man den Schutz der Natur?", "answer": "Umweltschutz" },
+          { "value": 200, "question": "Was ist ein erneuerbarer Energieträger?", "answer": "Sonne, Wind oder Wasser" },
+          { "value": 300, "question": "Wie nennt man die Erwärmung der Erde?", "answer": "Klimawandel" },
+          { "value": 400, "question": "Was verursacht den Treibhauseffekt?", "answer": "Treibhausgase" },
+          { "value": 500, "question": "Wie nennt man Mülltrennung?", "answer": "Recycling" },
+          { "value": 600, "question": "Wie nennt man nachhaltiges Wirtschaften?", "answer": "Nachhaltigkeit" }
+        ]
+      }
+    ]
+  },
+
+  "Physik": {
+    "categories": [
+      {
+        "title": "Mechanik",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man die Änderung des Ortes?", "answer": "Bewegung" },
+          { "value": 200, "question": "Wie heißt die Einheit der Geschwindigkeit?", "answer": "Meter pro Sekunde" },
+          { "value": 300, "question": "Wie nennt man die Kraft, die Körper anzieht?", "answer": "Gravitation" },
+          { "value": 400, "question": "Wie heißt das zweite Newtonsche Gesetz?", "answer": "Kraft = Masse · Beschleunigung" },
+          { "value": 500, "question": "Wie nennt man die Trägheit eines Körpers?", "answer": "Masse" },
+          { "value": 600, "question": "Wie heißt die Einheit der Kraft?", "answer": "Newton" }
+        ]
+      },
+      {
+        "title": "Energie",
+        "questions": [
+          { "value": 100, "question": "Was kann Energie bewirken?", "answer": "Arbeit verrichten" },
+          { "value": 200, "question": "Wie heißt die Energie eines bewegten Körpers?", "answer": "Bewegungsenergie" },
+          { "value": 300, "question": "Wie heißt die Energie durch Höhe?", "answer": "Lageenergie" },
+          { "value": 400, "question": "Wie heißt die Einheit der Energie?", "answer": "Joule" },
+          { "value": 500, "question": "Was ist Energieerhaltung?", "answer": "Energie geht nicht verloren" },
+          { "value": 600, "question": "Wie nennt man elektrische Energie im Haushalt?", "answer": "Elektrische Energie" }
+        ]
+      },
+      {
+        "title": "Elektrizität",
+        "questions": [
+          { "value": 100, "question": "Wie nennt man den Fluss elektrischer Ladungen?", "answer": "Elektrischer Strom" },
+          { "value": 200, "question": "Wie heißt die Einheit der Stromstärke?", "answer": "Ampere" },
+          { "value": 300, "question": "Wie heißt die Einheit der Spannung?", "answer": "Volt" },
+          { "value": 400, "question": "Wie heißt der Widerstand mit dem Symbol R?", "answer": "Elektrischer Widerstand" },
+          { "value": 500, "question": "Wie lautet das Ohmsche Gesetz?", "answer": "U = R · I" },
+          { "value": 600, "question": "Wie nennt man einen geschlossenen Stromkreis?", "answer": "Stromkreis" }
+        ]
+      },
+      {
+        "title": "Optik",
+        "questions": [
+          { "value": 100, "question": "Was ist Licht?", "answer": "Elektromagnetische Strahlung" },
+          { "value": 200, "question": "Wie nennt man die Ablenkung von Licht?", "answer": "Brechung" },
+          { "value": 300, "question": "Wie nennt man das Zurückwerfen von Licht?", "answer": "Reflexion" },
+          { "value": 400, "question": "Wie heißt das Zerlegen von Licht in Farben?", "answer": "Spektrum" },
+          { "value": 500, "question": "Wie nennt man ein durchsichtiges Material?", "answer": "Transparent" },
+          { "value": 600, "question": "Wie nennt man die Geschwindigkeit des Lichts?", "answer": "Lichtgeschwindigkeit" }
+        ]
+      },
+      {
+        "title": "Wärmelehre",
+        "questions": [
+          { "value": 100, "question": "Was misst ein Thermometer?", "answer": "Temperatur" },
+          { "value": 200, "question": "Wie heißt die Einheit der Temperatur?", "answer": "Grad Celsius" },
+          { "value": 300, "question": "Wie nennt man den Übergang von fest zu flüssig?", "answer": "Schmelzen" },
+          { "value": 400, "question": "Wie nennt man den Übergang von flüssig zu gasförmig?", "answer": "Verdampfen" },
+          { "value": 500, "question": "Wie nennt man die Übertragung von Wärme durch Teilchenbewegung?", "answer": "Wärmeleitung" },
+          { "value": 600, "question": "Wie nennt man Wärmeübertragung durch Strömung?", "answer": "Konvektion" }
+        ]
+      },
+      {
+        "title": "Schall",
+        "questions": [
+          { "value": 100, "question": "Was ist Schall?", "answer": "Eine mechanische Welle" },
+          { "value": 200, "question": "Wie heißt die Einheit der Lautstärke?", "answer": "Dezibel" },
+          { "value": 300, "question": "Wie breitet sich Schall aus?", "answer": "Als Welle" },
+          { "value": 400, "question": "Wie nennt man hohe Töne?", "answer": "Hohe Frequenz" },
+          { "value": 500, "question": "Wie nennt man tiefe Töne?", "answer": "Niedrige Frequenz" },
+          { "value": 600, "question": "Warum hört man im Vakuum nichts?", "answer": "Schall braucht ein Medium" }
+        ]
+      }
+    ]
+  }
+}

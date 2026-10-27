@@ -1,0 +1,163 @@
+/*
+  Design tokens. Change the look here: night-blue stage, luminous blue tiles, gold accents.
+*/
+:root {
+  --bg: #060a1c;
+  --bg-glow: #1c2d78;
+  --surface: #0e1534;
+  --surface-2: #162050;
+  --line: rgb(160 175 255 / 0.16);
+  --text: #f4f6ff;
+  --text-muted: #a9b3dc;
+
+  --tile-1: #3150d6;
+  --tile-2: #1a2885;
+  --tile-hover-1: #3d5ff0;
+  --tile-hover-2: #22339e;
+  --tile-done: rgb(255 255 255 / 0.035);
+  --header-1: #141e4c;
+  --header-2: #0b1232;
+
+  --gold: #ffc940;
+  --gold-light: #ffe28f;
+  --gold-dark: #f29f05;
+  --gold-glow: rgb(255 201 64 / 0.45);
+
+  --primary-1: #4f6dff;
+  --primary-2: #3048e0;
+  --success-1: #22c06a;
+  --success-2: #138a4a;
+  --danger-1: #ef4b4e;
+  --danger-2: #c4262a;
+
+  --radius: 0.75rem;
+  --radius-sm: 0.4rem;
+  --shadow: 0 10px 30px rgb(0 0 0 / 0.45);
+
+  /* Dark page: the browser draws dark scrollbars and controls to match. */
+  color-scheme: dark;
+}
+
+/* Scrollbars: thin and in the page colors (Firefox, Chrome 121+, Safari 18.2+). */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--surface-2) transparent;
+}
+
+/* Base */
+*, *::before, *::after { box-sizing: border-box; }
+html, body, #app { height: 100%; margin: 0; }
+body {
+  min-width: 320px;
+  color: var(--text);
+  background:
+    radial-gradient(ellipse 80% 60% at 50% -10%, var(--bg-glow) 0%, transparent 70%),
+    var(--bg);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+}
+h1, h2, p { margin: 0; font-size: inherit; font-weight: inherit; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; border: 0; background: none; padding: 0; }
+button:disabled { cursor: default; opacity: 0.5; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Shared screen layout (game picker, team setup, scoreboard): a floating card. */
+.screen {
+  width: 100%;
+  min-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+.screen-content {
+  width: 100%;
+  max-width: 36rem;
+  padding: clamp(1.25rem, 4vw, 2.25rem);
+  background: rgb(14 21 52 / 0.75);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(8px);
+}
+.screen-title {
+  font-size: 1.75rem;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+/* Short gold underline under every title. */
+.screen-title::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 4px;
+  margin-top: 0.6rem;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--gold-light), var(--gold-dark));
+}
+.screen-text { margin-top: 1rem; color: var(--text-muted); }
+.alert { margin-top: 0.75rem; color: #ff9c9e; }
+
+/* Text and number inputs */
+.input {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: rgb(0 0 0 / 0.3);
+  color: var(--text);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.input::placeholder { color: var(--text-muted); opacity: 0.7; }
+.input:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px var(--gold-glow); }
+
+/* Modal dialogs (confirmation, settings) */
+.modal {
+  width: min(28rem, calc(100% - 2rem));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.75rem;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow);
+}
+.modal::backdrop { background: rgb(4 7 20 / 0.7); backdrop-filter: blur(4px); }
+.modal-actions {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+/* Buttons */
+.btn {
+  padding: 0.55rem 1.1rem;
+  border-radius: var(--radius-sm);
+  color: white;
+  font-weight: 600;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.18), 0 2px 6px rgb(0 0 0 / 0.3);
+  transition: filter 0.15s, transform 0.15s, box-shadow 0.15s;
+}
+.btn:hover:not(:disabled) { filter: brightness(1.12); }
+.btn:active:not(:disabled) { transform: translateY(1px); }
+.btn-primary { background: linear-gradient(180deg, var(--primary-1), var(--primary-2)); }
+.btn-success { background: linear-gradient(180deg, var(--success-1), var(--success-2)); }
+.btn-danger { background: linear-gradient(180deg, var(--danger-1), var(--danger-2)); }
+.btn-secondary {
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  box-shadow: none;
+}

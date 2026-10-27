@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Edo Jeopardy quiz file",
+  "description": "A single Jeopardy quiz or a named collection of quizzes.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/quiz"
+    },
+    {
+      "$ref": "#/$defs/quizCollection"
+    }
+  ],
+  "$defs": {
+    "quiz": {
+      "type": "object",
+      "properties": {
+        "categories": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/category"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "categories"
+      ]
+    },
+    "quizCollection": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "$ref": "#/$defs/quiz"
+      },
+      "propertyNames": {
+        "pattern": "\\S"
+      }
+    },
+    "category": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "questions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/question"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "title",
+        "questions"
+      ]
+    },
+    "question": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "question": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "answer": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "value",
+        "question",
+        "answer"
+      ]
+    }
+  }
+}

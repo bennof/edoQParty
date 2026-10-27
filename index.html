@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      // All paths are relative. Without a trailing slash ("/jeopardy" instead of
+      // "/jeopardy/") they would resolve one level too high, so add it.
+      (function () {
+        var path = location.pathname;
+        if (!path.endsWith("/") && !/\.[^/]*$/.test(path)) {
+          location.replace(path + "/" + location.search + location.hash);
+        }
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jeopardy</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

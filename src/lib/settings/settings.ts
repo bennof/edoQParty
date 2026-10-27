@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Benjamin Benno Falkner
+
 import { writable } from "svelte/store";
 
 export type GameSettings = {

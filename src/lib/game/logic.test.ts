@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Benjamin Benno Falkner
+
 import { describe, expect, it, vi } from "vitest";
 import { GameLogic } from "./logic";
 
@@ -32,12 +35,9 @@ describe("GameLogic", () => {
     );
   });
 
-  it("resets scores and teams", () => {
+  it("removes all teams", () => {
     const game = new GameLogic(null, ["Team A"]);
     game.addPointsToTeam("Team A", 200);
-
-    game.resetPoints();
-    expect(game.finalScores()).toEqual([{ name: "Team A", score: 0 }]);
 
     game.resetTeams();
     expect(game.teams).toEqual([]);

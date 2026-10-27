@@ -1,6 +1,9 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Benjamin Benno Falkner
+
 const english = {
   duplicateTeam: "This team name already exists.",
-  appName: "Jeopardy",
+  appName: "edoJeopardy",
   language: "Language",
   endGame: "End game",
   endGameConfirmTitle: "End the game?",
@@ -39,7 +42,7 @@ const english = {
 
 const german: Record<keyof typeof english, string> = {
   duplicateTeam: "Dieser Teamname ist bereits vergeben.",
-  appName: "Jeopardy",
+  appName: "edoJeopardy",
   language: "Sprache",
   endGame: "Spiel beenden",
   endGameConfirmTitle: "Spiel wirklich beenden?",

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Benjamin Benno Falkner
+
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { get } from "svelte/store";
 

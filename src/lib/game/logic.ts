@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Benjamin Benno Falkner
+
 import type { TeamScore } from "./types";
 
 export class GameLogic {
@@ -9,10 +12,6 @@ export class GameLogic {
     this.teams = [];
     for (const name of teamNames) this.addTeam(name);
     this.onChange = onChange;
-  }
-
-  setOnChangeCallback(callback: () => void): void {
-    this.onChange = callback;
   }
 
   addTeam(name: string): void {
@@ -31,12 +30,9 @@ export class GameLogic {
     if (!Number.isFinite(points) || !Number.isFinite(team.score + points)) {
       throw new Error("Points must be finite.");
     }
-    team.score += points;
-    this.notifyChange();
-  }
-
-  resetPoints(): void {
-    this.teams = this.teams.map((team) => ({ ...team, score: 0 }));
+    this.teams = this.teams.map((candidate) =>
+      candidate === team ? { ...candidate, score: candidate.score + points } : candidate,
+    );
     this.notifyChange();
   }
 

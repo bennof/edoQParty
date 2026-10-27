@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Edo Jeopardy quiz file",
+  "title": "edoJeopardy quiz file",
   "description": "A single Jeopardy quiz or a named collection of quizzes.",
   "oneOf": [
     {

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Benjamin Benno Falkner
+
 import { derived, writable } from "svelte/store";
 import { translate, type Locale, type MessageKey } from "./messages";
 

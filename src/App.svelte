@@ -1,3 +1,6 @@
+<!-- SPDX-License-Identifier: MIT
+     Copyright (c) 2026 Benjamin Benno Falkner -->
+
 <script lang="ts">
   import { onMount } from "svelte";
   import GameBoard from "./features/game/GameBoard.svelte";
@@ -10,6 +13,7 @@
   import type { Quiz, QuizCollection, TeamScore } from "./lib/game/types";
   import { locale, setLocale, t } from "./lib/i18n/locale";
   import type { Locale } from "./lib/i18n/messages";
+  import logo from "./assets/logo.png";
 
   type Screen = "select" | "teams" | "play" | "score";
 
@@ -65,7 +69,6 @@
 
   function changeLocale(nextLocale: Locale): void {
     setLocale(nextLocale);
-    document.documentElement.lang = nextLocale;
   }
 
   $: document.documentElement.lang = $locale;
@@ -76,13 +79,14 @@
 </script>
 
 <svelte:head>
-  <title>{gameName ? `Jeopardy - ${gameName}` : "Jeopardy"}</title>
+  <title>{gameName ? `${$t("appName")} – ${gameName}` : $t("appName")}</title>
 </svelte:head>
 
 <div class="layout">
   <header class="bar">
     <h1>
-      <span class="brand">{$t("appName")}</span>
+      <img class="logo" src={logo} alt="" width="36" height="36" />
+      <span class="brand"><span class="brand-edo">edo</span><span class="brand-jeopardy">Jeopardy</span></span>
       {#if gameName}<span class="game-name">{gameName}</span>{/if}
     </h1>
     <div class="header-actions">
@@ -215,23 +219,42 @@
   h1 {
     min-width: 0;
     display: flex;
-    align-items: baseline;
-    gap: 0.75rem;
+    align-items: center;
+    gap: 0.6rem;
     overflow: hidden;
     white-space: nowrap;
     font-size: 1.25rem;
     line-height: 1.75rem;
   }
 
+  .logo {
+    flex-shrink: 0;
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+
+  /* Wordmark as in the logo: "edo" white, "Jeopardy" gold. */
   .brand {
     flex-shrink: 0;
-    font-weight: 900;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    background: linear-gradient(180deg, var(--gold-light), var(--gold-dark));
+    font-family: var(--font-brand);
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+  }
+
+  .brand-edo,
+  .brand-jeopardy {
     background-clip: text;
     -webkit-background-clip: text;
     color: transparent;
+  }
+
+  .brand-edo {
+    background-image: linear-gradient(180deg, #ffffff, #c9d3f5);
+  }
+
+  .brand-jeopardy {
+    background-image: linear-gradient(180deg, var(--gold-light), var(--gold-dark));
   }
 
   .game-name {

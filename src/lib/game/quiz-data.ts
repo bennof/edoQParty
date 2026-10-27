@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Benjamin Benno Falkner
+
 import type { Quiz, QuizCollection } from "./types";
 
 function isRecord(value: unknown): value is Record<string, unknown> {

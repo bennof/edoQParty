@@ -1,4 +1,8 @@
-# Edo Jeopardy
+<p align="center">
+  <img src="branding/edojeopardy_logo_text.png" alt="edoJeopardy" width="260">
+</p>
+
+# edoJeopardy
 
 A classroom Jeopardy-style quiz game built with Svelte, TypeScript, and Vite.
 
@@ -7,6 +11,9 @@ A classroom Jeopardy-style quiz game built with Svelte, TypeScript, and Vite.
 - Load all quiz files from the `public/quizzes/` directory.
 - Import additional quizzes as JSON files.
 - Add teams, reveal questions and answers, award points, and review final scores.
+- Optional countdown timer for questions (gear icon → game settings).
+- Scales from phones to projectors; the board always fits the screen.
+- Keyboard friendly: Tab selects controls, Enter or Space activates them, Escape closes a question without awarding points.
 - Switch the interface between German and English. The selected language is saved in the browser.
 - Quiz content is kept as authored; only the application interface is translated.
 
@@ -73,6 +80,17 @@ location /jeopardy/quizzes/ {
 
 Add or remove quizzes by copying `*.json` files into that directory; no rebuild is needed. During `npm run dev` and `npm run preview`, a small Vite plugin generates `quizzes/index.json` in the same format on every request, so there is no file to maintain. An `index.json` in the listing is never loaded as a quiz.
 
+## Project structure
+
+| Path | Content |
+| --- | --- |
+| `src/features/` | Svelte components (game board, dialogs, screens) |
+| `src/lib/` | Game logic, quiz loading, settings, translations (with tests) |
+| `src/assets/` | Logo and icons used by the app |
+| `public/quizzes/` | Quiz files served next to the app |
+| `schemas/` | JSON Schema for quiz files |
+| `branding/` | Original logo artwork |
+
 ## Checks
 
 ```sh
@@ -84,5 +102,3 @@ npm run build
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](./LICENSE).
-
-Question dialogs support keyboard navigation: use Tab to select controls, Enter or Space to activate them, and Escape to close the question without awarding points.

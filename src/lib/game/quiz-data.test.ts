@@ -1,3 +1,9 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Benjamin Benno Falkner
+
+// This test runs in Node and reads the bundled quiz files from disk.
+/// <reference types="node" />
+
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { parseQuizCollection, parseUploadedQuiz } from "./quiz-data";

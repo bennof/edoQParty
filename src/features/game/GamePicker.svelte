@@ -1,3 +1,6 @@
+<!-- SPDX-License-Identifier: MIT
+     Copyright (c) 2026 Benjamin Benno Falkner -->
+
 <script lang="ts">
   import { t } from "../../lib/i18n/locale";
   import { parseUploadedQuiz } from "../../lib/game/quiz-data";

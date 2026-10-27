@@ -1,3 +1,6 @@
+/* SPDX-License-Identifier: MIT
+   Copyright (c) 2026 Benjamin Benno Falkner */
+
 /*
   Design tokens. Change the look here: night-blue stage, luminous blue tiles, gold accents.
 */
@@ -29,6 +32,9 @@
   --success-2: #138a4a;
   --danger-1: #ef4b4e;
   --danger-2: #c4262a;
+
+  /* Wordmark font, matching the logo. Bundled with the app, works offline. */
+  --font-brand: "Poppins", ui-rounded, system-ui, sans-serif;
 
   --radius: 0.75rem;
   --radius-sm: 0.4rem;

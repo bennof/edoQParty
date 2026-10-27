@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Benjamin Benno Falkner
+
 import { parseUploadedQuiz } from "./quiz-data";
 import type { QuizCollection } from "./types";
 

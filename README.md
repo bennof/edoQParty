@@ -57,26 +57,18 @@ A file (in the directory or imported in the app) can contain either a collection
 
 The app only uses relative paths, so the contents of `dist/` can be mounted at any location (e.g. `/jeopardy/` or `/schule/spiele/jeopardy/`). Open it with a trailing slash; if it is opened without one, the page adds it.
 
-The app reads the quiz list from `quizzes/index.json` (relative to the app). This is not a real file: nginx answers it with the JSON directory listing of `quizzes/`:
+The app reads the quiz list from `quizzes/index.json` (relative to the app). This is not a real file: nginx answers it with the JSON directory listing of `quizzes/`.
+
+A ready-to-use snippet is in [`nginx/edojeopardy.conf`](./nginx/edojeopardy.conf). Copy `dist/` to the server, copy the snippet to e.g. `/etc/nginx/snippets/`, adjust the URL path and directory at the top, and include it in your `server` block:
 
 ```nginx
-location = /jeopardy {
-    return 301 /jeopardy/;
-}
-
-location /jeopardy/ {
-    alias /var/www/edoJeopardy/;
-    index index.html;
-}
-
-location /jeopardy/quizzes/ {
-    alias /var/www/edoJeopardy/quizzes/;
-    autoindex on;
-    autoindex_format json;
-    # quizzes/index.json -> JSON listing of quizzes/
-    rewrite ^(.*/quizzes/)index\.json$ $1 break;
+server {
+    # ...
+    include /etc/nginx/snippets/edojeopardy.conf;
 }
 ```
+
+The snippet also sets cache headers: hashed files in `assets/` are cached for a year, while `index.html` and the quiz files are always revalidated, so new builds and new quizzes show up at once.
 
 Add or remove quizzes by copying `*.json` files into that directory; no rebuild is needed. During `npm run dev` and `npm run preview`, a small Vite plugin generates `quizzes/index.json` in the same format on every request, so there is no file to maintain. An `index.json` in the listing is never loaded as a quiz.
 
@@ -90,6 +82,7 @@ Add or remove quizzes by copying `*.json` files into that directory; no rebuild 
 | `public/quizzes/` | Quiz files served next to the app |
 | `schemas/` | JSON Schema for quiz files |
 | `branding/` | Original logo artwork |
+| `nginx/` | nginx configuration snippet for deployment |
 
 ## Checks
 

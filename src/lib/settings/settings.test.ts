@@ -37,7 +37,7 @@ describe("settings store", () => {
     updateSettings({ timerSeconds: 45 });
     expect(get(settings).timerSeconds).toBe(45);
     expect(setItem).toHaveBeenLastCalledWith(
-      "edoJeopardy.settings",
+      "edoQParty.settings",
       JSON.stringify({ timerEnabled: true, timerSeconds: 45 }),
     );
 

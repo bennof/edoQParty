@@ -3,7 +3,7 @@
 
 const english = {
   duplicateTeam: "This team name already exists.",
-  appName: "edoJeopardy",
+  appName: "edoQParty",
   language: "Language",
   endGame: "End game",
   endGameConfirmTitle: "End the game?",
@@ -42,7 +42,7 @@ const english = {
 
 const german: Record<keyof typeof english, string> = {
   duplicateTeam: "Dieser Teamname ist bereits vergeben.",
-  appName: "edoJeopardy",
+  appName: "edoQParty",
   language: "Sprache",
   endGame: "Spiel beenden",
   endGameConfirmTitle: "Spiel wirklich beenden?",

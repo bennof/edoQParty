@@ -5,7 +5,7 @@ import { derived, writable } from "svelte/store";
 import { translate, type Locale, type MessageKey } from "./messages";
 
 // Namespaced, because other apps may run on the same host (origin).
-const STORAGE_KEY = "edoJeopardy.locale";
+const STORAGE_KEY = "edoQParty.locale";
 
 function getInitialLocale(): Locale {
   try {

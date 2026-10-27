@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="branding/edojeopardy_logo_text.png" alt="edoJeopardy" width="260">
+  <img src="branding/edoqparty_logo.png" alt="edoQParty logo" width="160">
 </p>
 
-# edoJeopardy
+# edoQParty
 
-A classroom Jeopardy-style quiz game built with Svelte, TypeScript, and Vite.
+A classroom quiz game: teams pick questions from a board of categories and point values. Built with Svelte, TypeScript, and Vite.
 
 ## Features
 
@@ -55,16 +55,16 @@ A file (in the directory or imported in the app) can contain either a collection
 
 ## Deployment with nginx
 
-The app only uses relative paths, so the contents of `dist/` can be mounted at any location (e.g. `/jeopardy/` or `/schule/spiele/jeopardy/`). Open it with a trailing slash; if it is opened without one, the page adds it.
+The app only uses relative paths, so the contents of `dist/` can be mounted at any location (e.g. `/edoqparty/` or `/schule/spiele/edoqparty/`). Open it with a trailing slash; if it is opened without one, the page adds it.
 
 The app reads the quiz list from `quizzes/index.json` (relative to the app). This is not a real file: nginx answers it with the JSON directory listing of `quizzes/`.
 
-A ready-to-use snippet is in [`nginx/edojeopardy.conf`](./nginx/edojeopardy.conf). Copy `dist/` to the server, copy the snippet to e.g. `/etc/nginx/snippets/`, adjust the URL path and directory at the top, and include it in your `server` block:
+A ready-to-use snippet is in [`nginx/edoqparty.conf`](./nginx/edoqparty.conf). Copy `dist/` to the server, copy the snippet to e.g. `/etc/nginx/snippets/`, adjust the URL path and directory at the top, and include it in your `server` block:
 
 ```nginx
 server {
     # ...
-    include /etc/nginx/snippets/edojeopardy.conf;
+    include /etc/nginx/snippets/edoqparty.conf;
 }
 ```
 

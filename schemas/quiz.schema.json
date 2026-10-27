@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "edoJeopardy quiz file",
-  "description": "A single Jeopardy quiz or a named collection of quizzes.",
+  "title": "edoQParty quiz file",
+  "description": "A single quiz or a named collection of quizzes.",
   "oneOf": [
     {
       "$ref": "#/$defs/quiz"

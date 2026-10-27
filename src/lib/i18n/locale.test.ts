@@ -27,6 +27,6 @@ describe("locale storage", () => {
     const { locale, setLocale } = await import("./locale");
     expect(get(locale)).toBe("en");
     setLocale("de");
-    expect(setItem).toHaveBeenCalledWith("edoJeopardy.locale", "de");
+    expect(setItem).toHaveBeenCalledWith("edoQParty.locale", "de");
   });
 });

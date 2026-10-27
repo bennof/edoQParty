@@ -18,7 +18,7 @@ export const DEFAULT_SETTINGS: GameSettings = {
 };
 
 // Namespaced, because other apps may run on the same host (origin).
-const STORAGE_KEY = "edoJeopardy.settings";
+const STORAGE_KEY = "edoQParty.settings";
 
 /** Rounds and clamps a timer value; returns null if it is not a number. */
 export function normalizeTimerSeconds(value: unknown): number | null {

@@ -86,7 +86,7 @@
   <header class="bar">
     <h1>
       <img class="logo" src={logo} alt="" width="36" height="36" />
-      <span class="brand"><span class="brand-edo">edo</span><span class="brand-jeopardy">Jeopardy</span></span>
+      <span class="brand"><span class="brand-edo">edo</span><span class="brand-qparty">QParty</span></span>
       {#if gameName}<span class="game-name">{gameName}</span>{/if}
     </h1>
     <div class="header-actions">
@@ -233,7 +233,7 @@
     height: 2.25rem;
   }
 
-  /* Wordmark as in the logo: "edo" white, "Jeopardy" gold. */
+  /* Wordmark: "edo" white, "QParty" gold. */
   .brand {
     flex-shrink: 0;
     font-family: var(--font-brand);
@@ -243,7 +243,7 @@
   }
 
   .brand-edo,
-  .brand-jeopardy {
+  .brand-qparty {
     background-clip: text;
     -webkit-background-clip: text;
     color: transparent;
@@ -253,7 +253,7 @@
     background-image: linear-gradient(180deg, #ffffff, #c9d3f5);
   }
 
-  .brand-jeopardy {
+  .brand-qparty {
     background-image: linear-gradient(180deg, var(--gold-light), var(--gold-dark));
   }
 

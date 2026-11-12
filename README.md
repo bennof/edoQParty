@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="branding/edoqparty_logo.png" alt="edoQParty logo" width="160">
+  <img src="branding/edoqparty_logo_text.png" alt="edoQParty logo" width="160">
 </p>
 
 # edoQParty

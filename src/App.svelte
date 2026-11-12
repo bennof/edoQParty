@@ -12,6 +12,7 @@
   import { INDEX_FILE, loadQuizDirectory } from "./lib/game/quiz-directory";
   import type { Quiz, QuizCollection, TeamScore } from "./lib/game/types";
   import { locale, setLocale, t } from "./lib/i18n/locale";
+  import { LEGAL_FILE, loadLegalFile, parseLegalLinks } from "./lib/legal/legal-links";
   import type { Locale } from "./lib/i18n/messages";
   import logo from "./assets/logo.png";
 
@@ -27,6 +28,7 @@
   let failedFiles: string[] = [];
   let confirmingEnd = false;
   let settingsOpen = false;
+  let legalFile: unknown = null;
 
   const logic = new GameLogic(() => {
     teams = [...logic.teams];
@@ -72,8 +74,10 @@
   }
 
   $: document.documentElement.lang = $locale;
+  $: legalLinks = parseLegalLinks(legalFile, $locale);
 
   onMount(() => {
+    void loadLegalFile(`${import.meta.env.BASE_URL}${LEGAL_FILE}`).then((content) => (legalFile = content));
     void loadGames();
   });
 </script>
@@ -188,6 +192,16 @@
         <span class="score-value">{team.score}</span>
       </span>
     {/each}
+    {#if legalLinks.imprint || legalLinks.privacy}
+      <nav class="legal" aria-label={$t("legalLinks")}>
+        {#if legalLinks.imprint}
+          <a href={legalLinks.imprint} target="_blank" rel="noopener noreferrer">{$t("imprint")}</a>
+        {/if}
+        {#if legalLinks.privacy}
+          <a href={legalLinks.privacy} target="_blank" rel="noopener noreferrer">{$t("privacy")}</a>
+        {/if}
+      </nav>
+    {/if}
   </footer>
 </div>
 
@@ -379,6 +393,25 @@
     display: flex;
     align-items: baseline;
     gap: 0.5rem;
+  }
+
+  .legal {
+    flex-basis: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 1.25rem;
+    font-size: 0.8rem;
+  }
+
+  .legal a {
+    color: var(--text-muted);
+    text-decoration: none;
+  }
+
+  .legal a:hover,
+  .legal a:focus-visible {
+    color: var(--gold);
+    text-decoration: underline;
   }
 
   .score-name {

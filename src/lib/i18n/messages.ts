@@ -38,6 +38,9 @@ const english = {
   loadErrorDescription: "Check the quiz directory and try again.",
   retry: "Try again",
   selectTeam: "Add at least one team to award points.",
+  imprint: "Imprint",
+  privacy: "Privacy policy",
+  legalLinks: "Legal information",
 } as const;
 
 const german: Record<keyof typeof english, string> = {
@@ -77,6 +80,9 @@ const german: Record<keyof typeof english, string> = {
   loadErrorDescription: "Prüfe das Quiz-Verzeichnis und versuche es erneut.",
   retry: "Erneut versuchen",
   selectTeam: "Füge mindestens ein Team hinzu, um Punkte zu vergeben.",
+  imprint: "Impressum",
+  privacy: "Datenschutz",
+  legalLinks: "Rechtliche Hinweise",
 };
 
 export const messages = { en: english, de: german };

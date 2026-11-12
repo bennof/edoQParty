@@ -1,0 +1,10 @@
+{
+  "imprint": {
+    "de": "https://example.org/impressum",
+    "en": "https://example.org/imprint"
+  },
+  "privacy": {
+    "de": "https://example.org/datenschutz",
+    "en": "https://example.org/privacy"
+  }
+}

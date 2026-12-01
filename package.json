@@ -1,7 +1,7 @@
 {
   "name": "edoqparty",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Classroom quiz game with a question board for teams.",
   "license": "MIT",
   "author": "Benjamin Benno Falkner <benno@falkner.xyz>",
